@@ -1,7 +1,16 @@
 # 💫 About Me:
-I am currently working on github<br>i m looking to collabrate on github<br>
+I am currently pursuing my B.Tech degree at ITM Skills University.
 
-Learning new technonlogies 
+I am passionate about technology, coding, and learning new skills.
+
+Interested in Data Analytics, Web Development, and Artificial Intelligence.
+
+Currently learning HTML, CSS, JavaScript, and Git & GitHub.
+
+I enjoy exploring new technologies and building projects.
+
+Apart from technology, I am passionate about Cricket. 🏏
+
 
 
 
