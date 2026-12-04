@@ -1,6 +1,9 @@
 # 💫 About Me:
 I am currently working on github<br>i m looking to collabrate on github<br>
 
+Learning new technonlogies 
+
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/adwait_pvtt) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Vadapav X Chokli) 
